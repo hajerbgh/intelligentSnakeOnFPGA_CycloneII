@@ -1,0 +1,12 @@
+*.elf
+*.map
+*.objdump
+*.o
+obj/
+db/
+incremental_db/
+output_files/
+*.sof
+*.sopcinfo
+*_bsp/
+__pycache__/
