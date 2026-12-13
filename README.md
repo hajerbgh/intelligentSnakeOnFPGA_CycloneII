@@ -295,8 +295,6 @@ F,tick,mode,learn,dead,score,best,games,action,fx,fy,len,x0,y0,x1,y1,...
 
 ## Auteur
 
-*Ton nom — module de codesign matériel/logiciel — année universitaire.*
+*Hajer Benghazi — module de codesign matériel/logiciel — 2026.*
 
-## Licence
 
-*À compléter (par exemple MIT).*
